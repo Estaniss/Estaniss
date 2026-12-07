@@ -132,7 +132,9 @@ I enjoy solving real-world problems, exploring new technologies and turning idea
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB.svg?style=for-the-badge)](https://estanis-portifolio.vercel.app/)
+<a href="https://estanis-portifolio.vercel.app/" target="_blank">
+  <img src="https://badgen.net/badge/PORTFOLIO/ACESSAR/2563EB?icon=chrome" alt="Portfolio"/>
+</a>
 
 <a href="https://estaniss.github.io/curriculo-/">
 <img src="https://img.shields.io/badge/Resume-View-64748B?style=for-the-badge&logo=readthedocs&logoColor=white" />
